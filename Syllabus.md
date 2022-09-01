@@ -40,17 +40,17 @@ This class assumes you can make things on the computer.  We’ll be doing most o
 
 [http://cycling74.com](http://cycling74.com)
 
-Specifically, we will be looking at using Max as a DSP environment for the Electro-Smith "Daisy" Platform:
+Along the way, we will be looking at using Max as a DSP environment for the Electro-Smith "Daisy" Platform:
 
 [https://www.electro-smith.com/daisy](https://www.electro-smith.com/daisy)
 
-In addition, we’ll be looking at other creative coding environments for sound, including the audio frameworks for web Javascript.
+In addition, we’ll be looking at other creative coding environments for sound, including the audio frameworks for web Javascript. We will also learn about analog synthesis and signal processing, using the equipment in the [IDM Audio Lab](https://idmnyu.github.io/audiolab/) and the [Moog Mavis](https://www.moogmusic.com/products/mavis).
 
 **Texts / Resources**
 
 Code that we create in class (as well as this syllabus) will be published on the class GitHub:
 
-[https://github.com/IDMNYU/DM-GY6113-A-SoundStudio-SP22-DuBois](https://github.com/IDMNYU/DM-GY6113-A-SoundStudio-SP22-DuBois)
+[https://github.com/IDMNYU/DM-GY6113-A-SoundStudio-SP22-DuBois](https://github.com/IDMNYU/DM-GY6113-A-SoundStudio-FA22-DuBois)
 
 **Assignments and Grades**
 
