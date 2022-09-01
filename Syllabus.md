@@ -69,23 +69,23 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**[Week 1](https://docs.google.com/document/d/1FbQx2b0zAqkcnkYJGVlftqrRKmCZJwWgB_MXTrdcjU8/edit?usp=sharing) (9/1):** Introductions. The ear and the air. The voice and the hand. The magnet and the wire. The numbers. 
+**Week 1 (9/1):** Introductions. The ear and the air. The voice and the hand. The magnet and the wire. The numbers. 
 
-**[Week 2](https://docs.google.com/document/d/1MvVD4nuz6Ek6WrcSUNEMH6qUV7sRTi3kXLky-lkTGD8/edit) (9/8):** Classic synthesis. Analog synthesizers and code-based audio toolkits.
+**Week 2 (9/8):** Classic synthesis. Analog synthesizers and code-based audio toolkits.
 
-**[Week 3](https://docs.google.com/document/d/1W7jxdVic3NGNaeXi5qhbJuaFwOFb0rfIBYd8KNTijic/edit) (9/15):** Sampling. Phonography, ROMplers, and granular synthesis.
+**Week 3 (9/15):** Sampling. Phonography, ROMplers, and granular synthesis.
 
-**[Week 4](https://docs.google.com/document/d/1HZKt4tMutTvW3kE_NFVTebsGK-BY_Uv1DjwpJCx6k7M/edit) (9/22):** Signal processing (time domain). Compressors, distortions, filters.
+**Week 4 (9/22):** Signal processing (time domain). Compressors, distortions, filters.
 
-**[Week 5](https://docs.google.com/document/d/1yxiTpn6-nIBYvSgj8Fte6eynxzXpHAlaHCKblF2SQek/edit) (9/29):** Interfaces and control protocols. CV/Gate, MIDI, OSC.
+**Week 5 (9/29):** Interfaces and control protocols. CV/Gate, MIDI, OSC.
 
-**[Week 6](https://docs.google.com/document/d/1LCd4QGuYJR5QfdDj6XFz2s61T0iM7YC2ZQHpuyfMkfA/edit) (10/6):** More signal processing (time domain). Modulation, delays, spatial effects.
+**Week 6 (10/6):** More signal processing (time domain). Modulation, delays, spatial effects.
 
 **Week 7 (3/9):** MIDTERM CRIT
 
-**[Week 8](https://docs.google.com/document/d/1usOkIHMzvo_Uliq4jE7QkJ7ulhAYhXonrnijhaqWj2M/edit) (10/13):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
+**Week 8 (10/13):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
 
-**[Week 9](https://docs.google.com/document/d/1iVIHr8banjYYQVTz0lt34xWIp8XrwTCmBYpeOshN7gM/edit) (10/20):** More interfaces and controls. Sequencing.
+**Week 9 (10/20):** More interfaces and controls. Sequencing.
 
 **Week 10 (10/27):** Algorithmic and generative composition.
 
