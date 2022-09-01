@@ -81,23 +81,23 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 6 (10/6):** More signal processing (time domain). Modulation, delays, spatial effects.
 
-**Week 7 (3/9):** MIDTERM CRIT
+**Week 7 (10/13):** MIDTERM CRIT
 
-**Week 8 (10/13):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
+**Week 8 (10/20):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
 
-**Week 9 (10/20):** More interfaces and controls. Sequencing.
+**Week 9 (10/27):** More interfaces and controls. Sequencing.
 
-**Week 10 (10/27):** Algorithmic and generative composition.
+**Week 10 (11/3):** Algorithmic and generative composition.
 
-**Week 11 (11/3):**  Parametric synthesis and physical modeling
+**Week 11 (11/10):**  Parametric synthesis and physical modeling
 
-**Week 12 (11/10):** Synesthesia.
+**Week 12 (11/17):** Synesthesia.
 
-**Week 13 (11/17):** Analysis and ML audio.
+**Week 13 (12/1):** Analysis and ML audio.
 
-**Week 14 (12/1):** Debugging.
+**Week 14 (12/8):** Debugging.
 
-**FINAL PRESENTATION (12/8)**
+**FINAL PRESENTATION (12/15)**
 
 Enjoy the class!
 
