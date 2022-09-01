@@ -14,7 +14,7 @@ Morton Subotnick, [Silver Apples of The Moon](https://www.youtube.com/watch?v=3G
 
 Alice Shields, [The Transformation of Ani](https://www.youtube.com/watch?v=7yOS_6sCkkU) (1970)
 
-Suzanne Ciani, [Buchla Concerts](https://www.youtube.com/watch?v=7vZGeHBfxU0&t=1489s) (1975)
+Suzanne Ciani, [Buchla Concerts](https://www.youtube.com/watch?v=f5Ji2Me6JhM&t=1690s&ab_channel=%E2%83%9D) (1975)
 
 Laurie Spiegel, [The Expanding Universe](https://www.youtube.com/watch?v=KD8hkveKmYQ) (1980)
 
