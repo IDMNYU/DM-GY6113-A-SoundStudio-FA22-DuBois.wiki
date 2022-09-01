@@ -18,6 +18,8 @@ Suzanne Ciani, [Buchla Concerts](https://www.youtube.com/watch?v=7vZGeHBfxU0&t=1
 
 Laurie Spiegel, [The Expanding Universe](https://www.youtube.com/watch?v=KD8hkveKmYQ) (1980)
 
+Charanjit Singh, [Ten Ragas to a Disco Beat](https://www.youtube.com/watch?v=BN8M2irJVJA&t=235s&ab_channel=RonaldGrinder) (1982)
+
 Jean-Claude Risset, [Sud](https://www.youtube.com/watch?v=Fhj2O4jToKI) (1985)
 
 Éliane Radigue, [Jetsun Mila](https://www.youtube.com/watch?v=oneBG6N0_uY) (1987)
