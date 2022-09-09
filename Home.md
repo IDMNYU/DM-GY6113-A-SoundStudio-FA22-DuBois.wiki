@@ -6,6 +6,8 @@ _Assignments_:
 
 Listen to some [[music]].
 
+[[Assignment 1]]: make some noise. Due 9/22.
+
 _Facilities resources_:
 
 [The IDM Audio Lab](https://idmnyu.github.io/audiolab/)
