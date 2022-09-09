@@ -18,6 +18,7 @@ To prep:
 - Sunshine Jone's [ode to the SH-101](https://www.youtube.com/watch?v=ksU7GwykPXQ&t=204s&ab_channel=SunshineJones)
 - Alex Ball's tutorials on how to make a [Prophet synth sound like Radiohead](https://www.youtube.com/watch?v=DvRv0TlMI5M&t=571s&ab_channel=AlexBall)
 - This lovely clip of Vangelis [talking about the CS-80](https://www.youtube.com/watch?v=zoEkyBX7qsg&ab_channel=analoghell).
+- This awesome mini-doc of [Kaitlyn Aurelia Smith](https://www.youtube.com/watch?v=95UvPlhjbE4&ab_channel=FACTmagazine) doing her thing.
 
 4 - Start hanging out in the Audio Lab and trying things. The days for our class are **Mondays, Wednesdays, and Saturdays**, but I will be there other days as will Arwa.
 
