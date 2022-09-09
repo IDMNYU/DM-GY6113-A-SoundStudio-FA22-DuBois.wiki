@@ -19,4 +19,13 @@ To prep:
 - Alex Ball's tutorials on how to make a [Prophet synth sound like Radiohead](https://www.youtube.com/watch?v=DvRv0TlMI5M&t=571s&ab_channel=AlexBall)
 - This lovely clip of Vangelis [talking about the CS-80](https://www.youtube.com/watch?v=zoEkyBX7qsg&ab_channel=analoghell).
 
+4 - Start hanging out in the Audio Lab and trying things. The days for our class are **Mondays, Wednesdays, and Saturdays**, but I will be there other days as will Arwa.
 
+Some ideas for the assignment:
+
+- If you are a musical person, you are welcome to make some music. The synths have keyboards and most can be driven by MIDI with a little work.
+- If you are a person more interested in experimenting with sound, make some sounds. All of the synths are amazing sound effects machines.
+- If you want to take a more anthropological / historical approach, research some well-known things made with the synths we have (e.g. R2D2 on the ARP2600 / TTSH; the Blade Runner soundtrack on the CS-80 / Deckard's Dream; that goddamn [Toto song](https://www.youtube.com/watch?v=_tFuxC74XDc&ab_channel=Reverb) on the Prophet) and recreate it, seeing what about the synth makes it characteristic.
+- If you want to take a more engineering approach, do a compare-and-contrast of an equivalent feature on more than one synth, e.g. how does the filter compare on the TTSH versus the Prophet? What does the LFO on the SH-101 do that doesn't exist on any of the other synths?
+
+You can make a straight recording that we listen to and enjoy, or something that you want to talk over and present a bit for discussion.
