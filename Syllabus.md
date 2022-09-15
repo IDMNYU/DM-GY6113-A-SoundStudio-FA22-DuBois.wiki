@@ -73,7 +73,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **[Week 2](https://docs.google.com/document/d/1MvVD4nuz6Ek6WrcSUNEMH6qUV7sRTi3kXLky-lkTGD8/edit) (9/8):** Classic synthesis. Analog synthesizers and code-based audio toolkits.
 
-**Week 3 (9/15):** Sampling. Phonography, ROMplers, and granular synthesis.
+**[Week 3](https://docs.google.com/document/d/1W7jxdVic3NGNaeXi5qhbJuaFwOFb0rfIBYd8KNTijic/edit) (9/15):** Sampling. Phonography, ROMplers, and granular synthesis.
 
 **Week 4 (9/22):** Signal processing (time domain). Compressors, distortions, filters.
 
