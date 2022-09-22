@@ -8,6 +8,8 @@ Listen to some [[music]].
 
 [[Assignment 1]]: make some noise. Due 9/22.
 
+[[Assignment 2]]: control something. Due 10/6.
+
 _Facilities resources_:
 
 [The IDM Audio Lab](https://idmnyu.github.io/audiolab/)
