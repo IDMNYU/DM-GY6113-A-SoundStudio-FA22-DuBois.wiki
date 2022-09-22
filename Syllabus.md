@@ -75,7 +75,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **[Week 3](https://docs.google.com/document/d/1W7jxdVic3NGNaeXi5qhbJuaFwOFb0rfIBYd8KNTijic/edit) (9/15):** Sampling. Phonography, ROMplers, and granular synthesis.
 
-**Week 4 (9/22):** Signal processing (time domain). Compressors, distortions, filters.
+**[Week 4](https://docs.google.com/document/d/1HZKt4tMutTvW3kE_NFVTebsGK-BY_Uv1DjwpJCx6k7M/edit) (9/22):** Signal processing (time domain). Compressors, distortions, filters.
 
 **Week 5 (9/29):** Interfaces and control protocols. CV/Gate, MIDI, OSC.
 
