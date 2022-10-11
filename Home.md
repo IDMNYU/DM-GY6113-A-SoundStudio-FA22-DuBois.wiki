@@ -10,6 +10,8 @@ Listen to some [[music]].
 
 [[Assignment 2]]: control something. Due 10/6.
 
+[[Midterm Crit]]: come up with some ideas. Due 10/13.
+
 _Facilities resources_:
 
 [The IDM Audio Lab](https://idmnyu.github.io/audiolab/)
